@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Семейный бюджет - Планировщик</title>
+  <meta name="description" content="Удобный калькулятор семейного бюджета с рекомендациями и историей расчётов.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav container">
+      <a class="logo" href="#top">BudgetHome</a>
+      <div class="nav-actions">
+        <a class="nav-link" href="#calculator">Калькулятор</a>
+        <a class="nav-link" href="#features">Возможности</a>
+        <button id="themeToggle" class="theme-toggle" aria-label="Переключить тему">🌙</button>
+      </div>
+    </nav>
+
+    <div id="top" class="hero-content container">
+      <h1>Семейный бюджет без хаоса</h1>
+      <p>
+        Отслеживайте доходы и расходы за минуту, получайте подсказки и держите
+        финансовую цель под контролем.
+      </p>
+      <a class="btn btn-primary" href="#calculator">Начать расчёт</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="features" class="section container">
+      <h2>Что уже умеет сайт</h2>
+      <div class="feature-grid">
+        <article class="card">
+          <h3>Быстрый расчёт</h3>
+          <p>Считаем баланс по ключевым категориям за один клик.</p>
+        </article>
+        <article class="card">
+          <h3>Умные подсказки</h3>
+          <p>Подскажем, где перерасход и как улучшить ситуацию.</p>
+        </article>
+        <article class="card">
+          <h3>История</h3>
+          <p>Последние расчёты сохраняются в браузере автоматически.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="calculator" class="section section-accent">
+      <div class="container">
+        <h2>Калькулятор семейного бюджета</h2>
+        <div class="dashboard">
+          <div class="card">
+            <h3>Доходы</h3>
+            <input type="number" id="incomeMain" placeholder="Основной доход">
+            <input type="number" id="incomeExtra" placeholder="Дополнительный доход">
+          </div>
+
+          <div class="card">
+            <h3>Расходы</h3>
+            <input type="number" id="expenseHousing" placeholder="Жильё">
+            <input type="number" id="expenseFood" placeholder="Еда">
+            <input type="number" id="expenseTransport" placeholder="Транспорт">
+            <input type="number" id="expenseFun" placeholder="Развлечения">
+            <input type="number" id="expenseOther" placeholder="Прочее">
+          </div>
+
+          <div class="actions">
+            <button id="calculateBtn" class="btn btn-primary">Рассчитать</button>
+            <button id="clearBtn" class="btn btn-secondary">Очистить</button>
+          </div>
+
+          <div id="result" class="result" aria-live="polite"></div>
+        </div>
+
+        <div class="history-wrap">
+          <h3>Последние расчёты</h3>
+          <ul id="historyList" class="history-list"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Сделано для удобного планирования семейных финансов.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
